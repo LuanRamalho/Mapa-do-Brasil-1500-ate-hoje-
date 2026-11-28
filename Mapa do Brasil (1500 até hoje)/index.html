@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#092b2b">
+    <meta name="description" content="Linha do tempo interativa com mapas e explicações sobre a formação territorial do Brasil, de 1500 aos dias atuais.">
+    <title>Brasil em Transformação | Mapas de 1500 ao Presente</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-topline">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> ATLAS HISTÓRICO INTERATIVO</span>
+            <span class="hero-period">1500 — PRESENTE</span>
+        </div>
+        <div class="hero-content">
+            <div>
+                <h1>Brasil em <span>transformação</span></h1>
+                <p class="hero-description">Uma viagem cartográfica pela formação do território brasileiro: das primeiras cartas náuticas à federação de 26 estados e do Distrito Federal.</p>
+            </div>
+            <div class="hero-stats" aria-label="Resumo da linha do tempo">
+                <div class="hero-stat"><strong>500+</strong><span>anos de história</span></div>
+                <div class="hero-stat"><strong>18</strong><span>períodos históricos</span></div>
+                <div class="hero-stat"><strong>27</strong><span>unidades da Federação hoje</span></div>
+            </div>
+        </div>
+        <div class="hero-bottomline">
+            <span><i class="line-icon"></i> MAPAS, TRATADOS E DIVISÕES POLÍTICAS</span>
+            <span>Explore a linha do tempo abaixo</span>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="intro-strip">
+            <div class="intro-mark">BR</div>
+            <div>
+                <h2>O território brasileiro não nasceu com os contornos atuais</h2>
+                <p>Selecione uma época para visualizar o mapa correspondente e entender o que mudou, por que mudou e como interpretar cada representação.</p>
+            </div>
+            <div class="intro-note"><span class="note-icon">i</span><span>Os mapas são documentos históricos de épocas diferentes. Nem todos representam fronteiras nacionais definitivas.</span></div>
+        </section>
+
+        <section class="workspace" aria-label="Linha do tempo e mapas históricos">
+            <aside class="timeline-panel">
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-kicker">NAVEGAÇÃO HISTÓRICA</span>
+                        <h2>Linha do tempo</h2>
+                    </div>
+                    <span class="period-count" id="periodCount">18 etapas</span>
+                </div>
+                <label class="search-box" for="timelineSearch">
+                    <span class="search-symbol">⌕</span>
+                    <input id="timelineSearch" type="search" placeholder="Buscar ano ou acontecimento..." autocomplete="off">
+                </label>
+                <div class="timeline-list" id="timelineList" aria-label="Períodos históricos"></div>
+                <div class="timeline-footer">
+                    <span class="timeline-footer-dot"></span>
+                    <span>18 marcos selecionados</span>
+                </div>
+            </aside>
+
+            <section class="content-panel">
+                <div class="content-topbar">
+                    <div class="breadcrumb"><span>HISTÓRIA DO BRASIL</span><b>/</b><span id="breadcrumbPeriod">1500</span></div>
+                    <div class="step-counter"><span id="currentStep">01</span><span class="step-slash">/</span><span id="totalSteps">18</span></div>
+                </div>
+
+                <div class="period-heading">
+                    <div class="period-heading-main">
+                        <div class="period-label-row">
+                            <span class="year-pill" id="yearPill">1500</span>
+                            <span class="category-label" id="categoryLabel">Cartografia e reivindicações</span>
+                        </div>
+                        <h2 id="periodTitle">Antes de existir um Brasil independente</h2>
+                        <p id="periodSubtitle">A costa conhecida pelos navegadores e o Tratado de Tordesilhas</p>
+                    </div>
+                    <div class="period-navigation">
+                        <button id="previousButton" class="nav-button" type="button" aria-label="Período anterior" disabled>←</button>
+                        <button id="nextButton" class="nav-button nav-button-next" type="button" aria-label="Próximo período">→</button>
+                    </div>
+                </div>
+
+                <div class="map-section">
+                    <div class="map-section-heading">
+                        <div>
+                            <span class="section-kicker">DOCUMENTO CARTOGRÁFICO</span>
+                            <h3>Mapa da época</h3>
+                        </div>
+                        <span class="map-access-label"><span class="online-dot"></span> Fonte histórica externa</span>
+                    </div>
+                    <div class="map-grid" id="mapGrid" aria-live="polite"></div>
+                    <div class="map-footnote" id="mapFootnote">As imagens e os documentos cartográficos são apresentados a partir de seus acervos de origem.</div>
+                </div>
+
+                <div class="explanation-grid">
+                    <article class="explanation-card main-explanation">
+                        <div class="card-heading"><span class="card-icon icon-book">▤</span><h3>Contexto histórico</h3></div>
+                        <p id="periodSummary"></p>
+                        <div class="detail-list" id="periodDetails"></div>
+                    </article>
+                    <article class="explanation-card changes-card">
+                        <div class="card-heading"><span class="card-icon icon-compass">✥</span><h3>O que mudou no território?</h3></div>
+                        <ul id="periodChanges"></ul>
+                    </article>
+                </div>
+
+                <article class="reading-card">
+                    <div class="reading-icon">⌖</div>
+                    <div><h3>Como interpretar este mapa</h3><p id="mapReading"></p></div>
+                </article>
+
+                <section class="sources-section">
+                    <div class="sources-heading">
+                        <div><span class="section-kicker">REFERÊNCIAS</span><h3>Fontes para consulta</h3></div>
+                        <span class="source-caption">Acervos históricos e instituições públicas</span>
+                    </div>
+                    <div class="source-list" id="sourceList"></div>
+                </section>
+
+                <div class="bottom-navigation">
+                    <div class="progress-copy"><span>PROGRESSO NA LINHA DO TEMPO</span><strong id="progressText">1 de 18 períodos</strong></div>
+                    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+                    <div class="bottom-buttons">
+                        <button id="bottomPrevious" type="button" class="text-nav" disabled>← Anterior</button>
+                        <button id="bottomNext" type="button" class="text-nav text-nav-next">Próximo período →</button>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section class="closing-note">
+            <div class="closing-emblem">✦</div>
+            <div><strong>Uma história construída em muitas camadas</strong><p>O formato do Brasil atual resulta de povos originários, colonização, ocupação, conflitos, tratados internacionais e decisões políticas tomadas ao longo de séculos.</p></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>BRASIL EM TRANSFORMAÇÃO</span>
+        <span>Projeto educativo • Mapas e textos com referências indicadas em cada período</span>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

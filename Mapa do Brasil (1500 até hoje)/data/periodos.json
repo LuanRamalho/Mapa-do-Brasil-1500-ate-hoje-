@@ -1,0 +1,783 @@
+[
+  {
+    "id": "1500",
+    "ordem": 1,
+    "ano": "1500",
+    "titulo": "Antes de existir um Brasil independente",
+    "subtitulo": "A costa conhecida pelos navegadores e o Tratado de Tordesilhas",
+    "categoria": "Cartografia e reivindicações",
+    "resumo": "Em 1500, não existia um Estado brasileiro com fronteiras definidas. O território que hoje chamamos Brasil era habitado por numerosos povos indígenas, com línguas, sociedades e territórios próprios. Para as monarquias ibéricas, a referência diplomática era o Tratado de Tordesilhas, assinado em 1494.",
+    "detalhes": [
+      "O Tratado de Tordesilhas estabeleceu uma linha imaginária de demarcação entre as áreas de expansão ultramarina de Portugal e Castela. A linha foi definida a 370 léguas a oeste das ilhas de Cabo Verde; as terras a leste ficariam na esfera portuguesa e as terras a oeste, na esfera castelhana.",
+      "A carta de Juan de la Cosa, concluída em 1500, é uma das primeiras representações cartográficas sobreviventes a incluir partes do continente americano. Ela registra o conhecimento geográfico europeu daquele momento, não uma fronteira nacional brasileira nem o conjunto do interior do continente.",
+      "A chegada da expedição de Pedro Álvares Cabral, em abril de 1500, ocorreu nesse contexto diplomático. A linha de Tordesilhas não deve ser interpretada como uma divisão efetiva de terras já ocupadas ou controladas pelos europeus: era um acordo entre coroas, ignorando a soberania e a presença dos povos indígenas."
+    ],
+    "mudancas": [
+      "A faixa a leste da linha de Tordesilhas era reivindicada por Portugal.",
+      "O interior era pouco conhecido pela cartografia europeia e não estava organizado em estados ou municípios.",
+      "Não havia um país chamado Brasil com governo próprio ou limites atuais."
+    ],
+    "leitura": "A primeira imagem é uma carta náutica de 1500, centrada no conhecimento geográfico europeu. A segunda é um mapa didático comparativo dos tratados de Tordesilhas, Madri e Santo Ildefonso. As cores e linhas representam reivindicações diplomáticas em épocas diferentes, não limites contemporâneos.",
+    "mapas": [
+      {
+        "tipo": "imagem",
+        "titulo": "Carta de Juan de la Cosa (1500)",
+        "url": "https://expobus.us.es/files/original/702aa80e9f3aea53a26a26bf2d9eeda160cede17.jpg",
+        "credito": "Reprodução da carta de Juan de la Cosa, 1500 — exposição da Universidad de Sevilla.",
+        "fonte": "https://expobus.us.es/s/facsimiles/page/juandelacosa"
+      },
+      {
+        "tipo": "imagem",
+        "titulo": "Linhas de Tordesilhas, Madri e Santo Ildefonso",
+        "url": "https://multi.rio/images/historia_do_brasil/imagem09-06_t.jpg",
+        "credito": "Mapa didático sobre os tratados que influenciaram a formação territorial.",
+        "fonte": "https://multi.rio/index.php/historia-do-brasil/america-portuguesa/86-da-am%C3%A9rica-portuguesa-ao-brasil/8799-os-contornos-do-territ%C3%B3rio"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "Biblioteca Nacional Digital — Cartografia histórica do século XVI ao XVIII",
+        "url": "https://bndigital.bn.gov.br/dossies/biblioteca-virtual-da-cartografia-historica-do-seculo-xvi-ao-xviii/a-representacao-cartografica-no-brasil-colonial-na-colecao-da-biblioteca-nacional/"
+      },
+      {
+        "nome": "Instituto Geográfico Nacional da Espanha — Carta de Juan de la Cosa",
+        "url": "https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/delacosa.html"
+      }
+    ]
+  },
+  {
+    "id": "1534",
+    "ordem": 2,
+    "ano": "1534–1536",
+    "titulo": "As capitanias hereditárias",
+    "subtitulo": "A colonização portuguesa passa a ser organizada em grandes faixas",
+    "categoria": "Administração colonial",
+    "resumo": "A Coroa portuguesa dividiu parte da costa em capitanias hereditárias, entregues a donatários por cartas de doação e forais. O sistema procurava estimular a ocupação, a defesa e a exploração econômica sem que a Coroa arcasse sozinha com todos os custos.",
+    "detalhes": [
+      "A divisão tradicionalmente é apresentada como quinze lotes de terra distribuídos a doze donatários. As faixas partiam do litoral e avançavam para o interior, em muitos casos com limites definidos por paralelos e acidentes geográficos. Não correspondiam aos estados brasileiros atuais.",
+      "Os donatários recebiam poderes e obrigações administrativas, judiciais e econômicas, mas a soberania continuava pertencendo à monarquia portuguesa. As capitanias eram concessões coloniais, e não países independentes.",
+      "O sistema teve resultados muito diferentes de uma região para outra. Pernambuco e São Vicente se destacaram, enquanto várias capitanias enfrentaram dificuldades financeiras, ataques, conflitos e problemas de povoamento. Ao longo dos séculos, muitas foram revertidas à Coroa ou reorganizadas."
+    ],
+    "mudancas": [
+      "A administração portuguesa se concentrou em faixas costeiras e seus sertões de concessão.",
+      "A divisão em capitanias tornou-se uma das primeiras estruturas territoriais coloniais duradouras.",
+      "Os limites eram imprecisos em várias áreas e não equivalem às fronteiras atuais."
+    ],
+    "leitura": "O mapa mostra a divisão das capitanias e seus nomes históricos. Observe que as linhas se projetam para o interior: elas indicam concessões coloniais, não o grau real de ocupação portuguesa de cada área.",
+    "mapas": [
+      {
+        "tipo": "imagem",
+        "titulo": "Capitanias hereditárias (1534–1536)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Novo_mapa_Capitanias.jpg",
+        "credito": "Mapa histórico das capitanias portuguesas — Wikimedia Commons.",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Novo_mapa_Capitanias.jpg"
+      },
+      {
+        "tipo": "imagem",
+        "titulo": "Capitanias portuguesas no século XVI",
+        "url": "https://atlas.fgv.br/sites/atlas.fgv.br/files/02-01-mapa-full.png",
+        "credito": "Atlas Histórico do Brasil — Fundação Getulio Vargas.",
+        "fonte": "https://atlas.fgv.br/marcos/administracao-colonial-nos-seculos-xvi-e-xvii/mapas/capitanias-portuguesas-no-seculo-16"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "Atlas Histórico do Brasil — FGV: Capitanias portuguesas no século XVI",
+        "url": "https://atlas.fgv.br/marcos/administracao-colonial-nos-seculos-xvi-e-xvii/mapas/capitanias-portuguesas-no-seculo-16"
+      },
+      {
+        "nome": "Atlas Histórico do Brasil — FGV",
+        "url": "https://atlas.fgv.br/"
+      }
+    ]
+  },
+  {
+    "id": "1600-1700",
+    "ordem": 3,
+    "ano": "Séculos XVI–XVII",
+    "titulo": "Entradas, bandeiras e expansão para o interior",
+    "subtitulo": "A ocupação ultrapassa a linha de Tordesilhas",
+    "categoria": "Expansão territorial",
+    "resumo": "A ocupação portuguesa deixou de se limitar à estreita faixa litorânea. Expedições de diferentes origens avançaram pelos rios, caminhos indígenas e sertões. A busca por mão de obra indígena escravizada, metais, pedras preciosas, terras para criação de gado e produtos da floresta esteve entre os motores dessa expansão.",
+    "detalhes": [
+      "As entradas e bandeiras percorreram áreas hoje situadas no interior do Brasil. A ação desses grupos foi violenta para muitos povos indígenas e contribuiu para ampliar a presença portuguesa em áreas que, pelo meridiano de Tordesilhas, seriam atribuídas à Espanha.",
+      "Em 1621, a Coroa criou duas grandes unidades administrativas: o Estado do Brasil e o Estado do Maranhão. O Estado do Maranhão abrangia inicialmente áreas do norte da América portuguesa; sua organização e denominação mudaram posteriormente, incluindo a designação Estado do Grão-Pará e Maranhão.",
+      "A expansão também ocorreu pela pecuária, pelas missões religiosas, pelos fortes, pela navegação amazônica e pela mineração. O mapa de rotas não deve ser lido como se todas as áreas percorridas tivessem sido ocupadas de forma contínua ou pacífica."
+    ],
+    "mudancas": [
+      "A presença portuguesa avançou para o interior da América do Sul.",
+      "As rotas fluviais e terrestres conectaram áreas distantes do litoral.",
+      "A organização administrativa do norte e do sul da colônia passou por separações e reorganizações."
+    ],
+    "leitura": "O primeiro mapa da FGV reúne rotas de entradas e bandeiras e ajuda a visualizar a expansão para o interior nos séculos XVI e XVII. A segunda imagem é posterior: representa a América portuguesa em 1766 e foi incluída apenas como comparação da organização administrativa que se desenvolveu depois. Nenhuma das imagens deve ser lida como uma fronteira internacional precisa ou como prova de ocupação contínua de todo o espaço representado.",
+    "mapas": [
+      {
+        "tipo": "imagem",
+        "titulo": "Bandeiras e entradas",
+        "url": "https://atlas.fgv.br/sites/atlas.fgv.br/files/styles/large/public/02-07-full_1.png?itok=9uPkRQIz",
+        "credito": "Atlas Histórico do Brasil — Fundação Getulio Vargas.",
+        "fonte": "https://atlas.fgv.br/marcos/bandeiras-e-bandeirantes/mapas/bandeiras-e-entradas"
+      },
+      {
+        "tipo": "imagem",
+        "titulo": "América portuguesa em 1766 — comparação administrativa posterior",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Am%C3%A9rica_Portuguesa._Brasil_Col%C3%B4nia.jpg",
+        "credito": "Mapa de 1766, posterior ao período principal desta etapa; usado apenas como comparação da organização administrativa colonial.",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_Portuguesa._Brasil_Col%C3%B4nia.jpg"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "Atlas Histórico do Brasil — FGV: Bandeiras e expansão territorial",
+        "url": "https://atlas.fgv.br/marcos/bandeiras-e-bandeirantes/mapas/bandeiras-e-entradas"
+      },
+      {
+        "nome": "Biblioteca Nacional Digital — cartografia histórica colonial",
+        "url": "https://bndigital.bn.gov.br/dossies/biblioteca-virtual-da-cartografia-historica-do-seculo-xvi-ao-xviii/a-representacao-cartografica-no-brasil-colonial-na-colecao-da-biblioteca-nacional/"
+      }
+    ]
+  },
+  {
+    "id": "1749-1750",
+    "ordem": 4,
+    "ano": "1749–1750",
+    "titulo": "O Mapa das Cortes e o Tratado de Madri",
+    "subtitulo": "A posse efetiva ganha importância na negociação das fronteiras",
+    "categoria": "Tratados de limites",
+    "resumo": "O Mapa das Cortes, preparado em 1749 no contexto das negociações diplomáticas, serviu de referência para o Tratado de Madri, assinado em 1750 entre Portugal e Espanha. O acordo procurou substituir a antiga linha de Tordesilhas por limites descritos com base em rios, montanhas e na ocupação efetiva.",
+    "detalhes": [
+      "O princípio do uti possidetis — em termos gerais, a ideia de reconhecer a posse efetiva — favoreceu a pretensão portuguesa sobre áreas ocupadas a oeste da linha de Tordesilhas. O tratado reconheceu, em linhas gerais, parte da expansão portuguesa na Amazônia, no Centro-Oeste e no Sul.",
+      "O acordo também envolveu trocas territoriais e conflitos locais, especialmente na região das missões jesuíticas guaranis. A aplicação do tratado encontrou resistência e dificuldades de demarcação no terreno.",
+      "O Tratado de Madri não produziu de imediato uma fronteira final e indiscutida. Foi anulado em 1761 pelo Tratado de El Pardo, e as negociações seguintes levaram a novos ajustes diplomáticos."
+    ],
+    "mudancas": [
+      "Tordesilhas deixou de ser a regra principal de demarcação entre as coroas ibéricas na América.",
+      "A ocupação efetiva e os acidentes naturais passaram a orientar a negociação de limites.",
+      "O acordo reconheceu parte da expansão portuguesa para o oeste, mas sua execução foi conflituosa."
+    ],
+    "leitura": "O mapa de 1749 é conhecido como Mapa das Cortes. As áreas coloridas e a linha de limite devem ser entendidas dentro das negociações luso-espanholas, e não como uma fotografia de fronteiras nacionais contemporâneas.",
+    "mapas": [
+      {
+        "tipo": "imagem",
+        "titulo": "Mapa dos Confins do Brasil — Mapa das Cortes (1749)",
+        "url": "https://journals.openedition.org/confins/docannexe/image/19181/img-2-small480.jpg",
+        "credito": "Mapa dos Confins do Brasil com as terras da Coroa da Espanha, 1749.",
+        "fonte": "https://journals.openedition.org/confins/19181"
+      },
+      {
+        "tipo": "imagem",
+        "titulo": "Expansão territorial e tratados (1494–1822)",
+        "url": "https://funag.gov.br/images/2020/Dezembro/AlexandreGusmao/mapa3-.jpeg",
+        "credito": "Fundação Alexandre de Gusmão — mapa histórico sobre os tratados de limites.",
+        "fonte": "https://www.gov.br/funag/pt-br/chdd/historia-diplomatica/personalidades-historicas/quem-foi-alexandre-de-gusmao"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "FUNAG — Quem foi Alexandre de Gusmão?",
+        "url": "https://www.gov.br/funag/pt-br/chdd/historia-diplomatica/personalidades-historicas/quem-foi-alexandre-de-gusmao"
+      },
+      {
+        "nome": "Atlas Histórico do Brasil — FGV: Tratados de fixação de limites territoriais",
+        "url": "https://atlas.fgv.br/verbetes/tratados-de-fixacao-de-limites-territoriais"
+      }
+    ]
+  },
+  {
+    "id": "1763-1801",
+    "ordem": 5,
+    "ano": "1763–1801",
+    "titulo": "Capitanias, vice-reino e novos tratados",
+    "subtitulo": "A administração colonial e as fronteiras continuam mudando",
+    "categoria": "Administração colonial e limites",
+    "resumo": "Na segunda metade do século XVIII, a América portuguesa estava organizada em capitanias gerais e subordinadas. A transferência da capital colonial de Salvador para o Rio de Janeiro, em 1763, refletiu a importância estratégica do Centro-Sul e das rotas ligadas à mineração e ao Prata.",
+    "detalhes": [
+      "O mapa do Vice-Reino do Brasil de 1763 registra capitanias como Pará, Maranhão, Pernambuco, Bahia, Minas Gerais, São Paulo, Mato Grosso e Rio de Janeiro. A divisão administrativa colonial era diferente da atual divisão estadual.",
+      "O Tratado de Santo Ildefonso, de 1777, procurou reorganizar os limites entre Portugal e Espanha. Em 1801, o Tratado de Badajoz voltou a influenciar a situação de áreas fronteiriças. A aplicação e a interpretação desses tratados não foram simples nem uniformes.",
+      "Ao longo do século XVIII, a mineração, a pecuária, a navegação e a ação militar fortaleceram núcleos de povoamento no interior. Isso contribuiu para aproximar a ocupação efetiva do desenho territorial que seria negociado no período seguinte."
+    ],
+    "mudancas": [
+      "A colônia possuía diversas capitanias, com diferentes graus de autonomia e subordinação.",
+      "O Rio de Janeiro tornou-se a capital colonial em 1763.",
+      "Os tratados de 1777 e 1801 alteraram a diplomacia de limites no Sul e em outras zonas de fronteira."
+    ],
+    "leitura": "O primeiro mapa representa a divisão administrativa em torno de 1763. O segundo mapa sintetiza reivindicações e tratados. As cores não significam que todo o espaço estivesse uniformemente povoado ou controlado.",
+    "mapas": [
+      {
+        "tipo": "imagem",
+        "titulo": "Vice-Reino do Brasil — capitanias da Coroa (1763)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Vice-Reino_do_Brazil_1763.jpg",
+        "credito": "Mapa histórico do Vice-Reino do Brasil, 1763 — Wikimedia Commons.",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Vice-Reino_do_Brazil_1763.jpg"
+      },
+      {
+        "tipo": "imagem",
+        "titulo": "Divisão administrativa da colônia no fim do século XVIII",
+        "url": "https://atlas.fgv.br/sites/atlas.fgv.br/files/styles/large/public/02_09_a_capitanias.png?itok=SnWuyx6q",
+        "credito": "Atlas Histórico do Brasil — Fundação Getulio Vargas.",
+        "fonte": "https://atlas.fgv.br/marcos/crise-do-sistema-colonial/mapas/divisao-administrativa-da-colonia-no-fim-do-seculo-18"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "Atlas Histórico do Brasil — FGV: divisão administrativa no fim do século XVIII",
+        "url": "https://atlas.fgv.br/marcos/crise-do-sistema-colonial/mapas/divisao-administrativa-da-colonia-no-fim-do-seculo-18"
+      },
+      {
+        "nome": "FUNAG — Tratado de Madri e Alexandre de Gusmão",
+        "url": "https://www.gov.br/funag/pt-br/chdd/historia-diplomatica/personalidades-historicas/quem-foi-alexandre-de-gusmao"
+      }
+    ]
+  },
+  {
+    "id": "1808-1822",
+    "ordem": 6,
+    "ano": "1808–1822",
+    "titulo": "Da chegada da Corte à Independência",
+    "subtitulo": "A América portuguesa passa por reorganizações políticas e territoriais",
+    "categoria": "Transição para a Independência",
+    "resumo": "A transferência da Corte portuguesa para o Rio de Janeiro, em 1808, elevou o peso político do território americano. Em 1815, o Brasil foi elevado à condição de Reino Unido a Portugal e Algarves. Nos anos que antecederam a Independência, algumas capitanias foram desmembradas ou reorganizadas.",
+    "detalhes": [
+      "Entre as mudanças anteriores à Independência estão a separação do Piauí do Maranhão, em 1811; a criação da capitania de Alagoas, em 1817, a partir de Pernambuco; e a separação de Sergipe da Bahia, em 1820. Também houve ajustes como a transferência do Triângulo Mineiro de Goiás para Minas Gerais, em 1816.",
+      "A elevação do Brasil a Reino Unido, em 1815, alterou seu estatuto político dentro da monarquia portuguesa, mas ainda não significava independência. A ruptura política ocorreu em 1822.",
+      "A configuração territorial do momento da Independência incluía a Cisplatina, região que corresponde em grande parte ao atual Uruguai. A separação da Cisplatina foi reconhecida após a Guerra da Cisplatina, em 1828."
+    ],
+    "mudancas": [
+      "Piauí, Alagoas e Sergipe aparecem como unidades separadas em relação às configurações coloniais anteriores.",
+      "A Corte instalada no Rio de Janeiro transformou a importância política e administrativa do Brasil.",
+      "A Cisplatina fazia parte do território do novo Império em 1822, mas não permaneceu nele."
+    ],
+    "leitura": "O mapa de 1822 permite visualizar a configuração provincial no momento da Independência. As províncias ainda não eram estados da federação republicana.",
+    "mapas": [
+      {
+        "tipo": "imagem",
+        "titulo": "Províncias do Brasil em 1822",
+        "url": "https://www.spfcpedia.com.br/mapas/brasil/imagens/mapa-brasil-1822.png",
+        "alternativas": [
+          "https://storage.googleapis.com/novo-blog-wordpress/2023/12/6d1a3d08-provincias-imperiais-1822.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/0/08/Imperio_do_Brazil_1822.jpg"
+        ],
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "credito": "Mapa das províncias brasileiras em 1822, disponibilizado pelo portal SPFCPedia.",
+        "fonte": "https://www.spfcpedia.com.br/mapas/brasil/imagens/mapa-brasil-1822.png"
+      },
+      {
+        "tipo": "imagem",
+        "titulo": "Império do Brasil — mapa histórico de 1822",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Imperio_do_Brazil_1822.jpg",
+        "credito": "Mapa histórico do Império do Brasil, edição comemorativa do centenário da Independência.",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Imperio_do_Brazil_1822.jpg"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — Breve histórico da configuração político-administrativa brasileira",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/breve_historico_da_configuracao_politico_administrativa_brasileira.pdf"
+      },
+      {
+        "nome": "Câmara dos Deputados — O Brasil na época da Independência",
+        "url": "https://www2.camara.leg.br/a-camara/visiteacamara/cultura-na-camara/arquivos/200-anos-da-constituinte-de-1823-1"
+      },
+      {
+        "nome": "SPFCPedia — mapa do Brasil em 1822",
+        "url": "https://www.spfcpedia.com.br/mapas/brasil/imagens/mapa-brasil-1822.png"
+      }
+    ]
+  },
+  {
+    "id": "1822",
+    "ordem": 7,
+    "ano": "1822",
+    "titulo": "As províncias do Império e a Cisplatina",
+    "subtitulo": "A Independência transforma capitanias em províncias e reorganiza o território imperial",
+    "categoria": "Brasil Império",
+    "resumo": "Na Independência, o Império do Brasil começou com 18 províncias na listagem histórica do IBGE: Alagoas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Minas Gerais, Pará, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, São Pedro do Rio Grande do Sul, Santa Catarina, São Paulo e Sergipe. A Cisplatina, correspondente em grande parte ao atual Uruguai, também estava então sob domínio brasileiro e aparece em mapas do período; sua separação foi reconhecida em 1828.",
+    "detalhes": [
+      "As províncias herdaram, em linhas gerais, os contornos das capitanias reais existentes no fim do período colonial, mas a transição não foi uma simples troca de nomes: novas unidades seriam criadas e limites seriam ajustados ao longo do Império.",
+      "A capital do Império era a cidade do Rio de Janeiro, que tinha estatuto administrativo próprio como Município Neutro, separado da província do Rio de Janeiro.",
+      "A Cisplatina foi incorporada à monarquia portuguesa como Província Cisplatina em 1821 e permaneceu sob domínio do Império brasileiro nos primeiros anos da Independência. Após a Guerra da Cisplatina, a Convenção Preliminar de Paz de 1828 reconheceu a independência do território, que se tornou o Uruguai. Por isso, muitos mapas de 1822 a mostram junto ao espaço imperial, embora ela não faça parte da lista das 18 províncias apresentada pelo IBGE na síntese da organização inicial."
+    ],
+    "mudancas": [
+      "As capitanias reais são convertidas em províncias imperiais.",
+      "A listagem histórica do IBGE registra 18 províncias; a Cisplatina também aparece sob domínio imperial em mapas do período.",
+      "O Município Neutro, onde ficava a capital, tinha situação distinta da província do Rio de Janeiro."
+    ],
+    "leitura": "Observe as províncias e a Cisplatina ao sul. A contagem de 18 províncias segue a síntese histórica do IBGE; a Cisplatina aparece em muitos mapas por estar sob domínio do Império naquele momento. O território corresponde em grande parte ao atual Uruguai e não integra as fronteiras brasileiras atuais.",
+    "mapas": [
+      {
+        "tipo": "imagem",
+        "titulo": "Brasil em 1822 — províncias imperiais",
+        "url": "https://storage.googleapis.com/novo-blog-wordpress/2023/12/6d1a3d08-provincias-imperiais-1822.jpg",
+        "alternativas": [
+          "https://www.spfcpedia.com.br/mapas/brasil/imagens/mapa-brasil-1822.png",
+          "https://upload.wikimedia.org/wikipedia/commons/0/08/Imperio_do_Brazil_1822.jpg"
+        ],
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "credito": "Mapa didático das províncias imperiais em 1822, publicado pelo Aprova Total.",
+        "fonte": "https://storage.googleapis.com/novo-blog-wordpress/2023/12/6d1a3d08-provincias-imperiais-1822.jpg"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — Breve histórico da configuração político-administrativa brasileira",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/breve_historico_da_configuracao_politico_administrativa_brasileira.pdf"
+      },
+      {
+        "nome": "Aprova Total — mapa das províncias imperiais de 1822",
+        "url": "https://aprovatotal.com.br/mapas-brasil/"
+      }
+    ]
+  },
+  {
+    "id": "1850-1853",
+    "ordem": 8,
+    "ano": "1850–1853",
+    "titulo": "Amazonas e Paraná tornam-se províncias",
+    "subtitulo": "Duas novas unidades ampliam a divisão provincial do Império",
+    "categoria": "Brasil Império",
+    "resumo": "Durante o Segundo Reinado, a divisão provincial mudou pouco em comparação com a grande expansão administrativa do período colonial. Duas mudanças importantes foram a criação da Província do Amazonas, em 1850, desmembrada do Pará, e a criação da Província do Paraná, em 1853, a partir da antiga comarca de Curitiba, ligada a São Paulo.",
+    "detalhes": [
+      "A criação do Amazonas reforçou a administração imperial na grande região amazônica. Sua capital foi instalada em Manaus, então denominada Cidade da Barra do Rio Negro, elevada à categoria de cidade em 1848 e renomeada Manaus em 1856.",
+      "A Província do Paraná foi criada em 1853, separando-se de São Paulo. Curitiba tornou-se sua capital provincial.",
+      "Essas mudanças ajudam a explicar por que mapas de 1872 já mostram uma divisão provincial diferente daquela de 1822. O mapa oficial do IBGE de 1872 é utilizado no próximo período como referência cartográfica documental."
+    ],
+    "mudancas": [
+      "Amazonas foi separado do Pará em 1850.",
+      "Paraná foi separado de São Paulo em 1853.",
+      "O Império passa a ter 20 províncias, além do Município Neutro da Corte."
+    ],
+    "leitura": "O mapa de 1872, produzido a partir do primeiro recenseamento geral do Império, permite observar a divisão provincial algumas décadas após as criações do Amazonas e do Paraná.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "Mapa oficial da divisão territorial — 1872",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 1,
+        "credito": "IBGE — Evolução da divisão territorial do Brasil, mapa de 1872.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — Evolução da Divisão Territorial do Brasil",
+        "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ]
+  },
+  {
+    "id": "1872",
+    "ordem": 9,
+    "ano": "1872",
+    "titulo": "O primeiro retrato estatístico do Império",
+    "subtitulo": "O Censo de 1872 registra províncias e municípios",
+    "categoria": "Brasil Império",
+    "resumo": "O Recenseamento Geral de 1872 foi o primeiro censo nacional do Brasil. O mapa associado mostra as províncias do Império, os limites municipais, as capitais provinciais e a capital imperial.",
+    "detalhes": [
+      "A divisão provincial incluía Amazonas, Pará, Maranhão, Piauí, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Alagoas, Sergipe, Bahia, Espírito Santo, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul, Minas Gerais, Goiás e Mato Grosso. A Corte era representada separadamente como capital do Império.",
+      "A cartografia do IBGE recupera os nomes e grafias usados na época e representa limites municipais reconstituídos a partir de bases históricas. A própria publicação alerta que a reconstrução dos limites municipais foi feita a partir da malha digital de 1991.",
+      "O mapa é importante porque permite comparar a estrutura imperial com as divisões republicanas posteriores. Ele não deve ser interpretado como se todos os limites municipais tivessem a precisão geométrica dos mapas digitais atuais."
+    ],
+    "mudancas": [
+      "O Brasil aparece dividido em províncias, não em estados.",
+      "Há representação de limites provinciais e municipais.",
+      "A capital do Império era o Rio de Janeiro, em condição administrativa própria."
+    ],
+    "leitura": "O mapa original integra a publicação do IBGE sobre a evolução territorial de 1872 a 2010. A legenda distingue limites de província, limites municipais, capitais provinciais e capital do Império.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1872",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 1,
+        "credito": "Fonte cartográfica: Diretoria Geral de Estatística, Recenseamento do Brasil de 1872; publicação digital do IBGE.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — Evolução da Divisão Territorial do Brasil (1872–2010)",
+        "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ]
+  },
+  {
+    "id": "1889-1900",
+    "ordem": 10,
+    "ano": "1889–1900",
+    "titulo": "A República transforma províncias em estados",
+    "subtitulo": "O mapa político passa a representar uma federação",
+    "categoria": "Primeira República",
+    "resumo": "Com a Proclamação da República, em 15 de novembro de 1889, as antigas províncias passaram à condição de estados. A mudança foi sobretudo institucional: em linhas gerais, as fronteiras provinciais foram mantidas, mas o país adotou o federalismo.",
+    "detalhes": [
+      "A federação nasceu com 20 estados e o Distrito Federal. A Constituição de 1891 consolidou a forma republicana e federativa. O antigo Município Neutro, onde ficava a capital, foi convertido em Distrito Federal.",
+      "A cidade do Rio de Janeiro continuou como capital federal até 1960. O estado do Rio de Janeiro manteve sua sede em Niterói, enquanto a área da cidade do Rio tinha estatuto federal próprio.",
+      "O mapa de 1900 é um dos primeiros registros cartográficos da série do IBGE já sob a República. Ele permite observar a passagem das províncias imperiais para os estados republicanos."
+    ],
+    "mudancas": [
+      "As antigas províncias passam a ser estados.",
+      "A federação começa com 20 estados mais o Distrito Federal.",
+      "O Rio de Janeiro, cidade-capital, fica separado do estado do Rio de Janeiro."
+    ],
+    "leitura": "O mapa de 1900 é a referência cartográfica próxima ao início da República. Ele não é um mapa datado de 15 de novembro de 1889, mas mostra a divisão territorial já sob o novo regime.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1900",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 2,
+        "credito": "IBGE — mapa de 1900, fonte: Recenseamento do Brasil de 1900.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — Breve histórico da configuração político-administrativa brasileira",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/breve_historico_da_configuracao_politico_administrativa_brasileira.pdf"
+      },
+      {
+        "nome": "Atlas Histórico do Brasil — FGV: Constituição de 1891",
+        "url": "https://atlas.fgv.br/verbetes/constituicao-de-1891"
+      }
+    ]
+  },
+  {
+    "id": "1903-1920",
+    "ordem": 11,
+    "ano": "1903–1920",
+    "titulo": "A incorporação do Acre",
+    "subtitulo": "O Tratado de Petrópolis altera a fronteira ocidental",
+    "categoria": "Primeira República",
+    "resumo": "O Tratado de Petrópolis, assinado em 17 de novembro de 1903, encerrou a disputa entre Brasil e Bolívia pela região do Acre. O território foi incorporado ao Brasil e organizado como Território Federal; só em 1962 se tornou estado.",
+    "detalhes": [
+      "A região havia sido ocupada por numerosos brasileiros, em especial ligados à economia da borracha, embora estivesse sob soberania boliviana. O acordo envolveu compensações e compromissos entre os dois países.",
+      "A incorporação do Acre não significou sua transformação imediata em estado. O Acre passou por organização territorial federal e foi elevado à categoria de estado em 15 de junho de 1962.",
+      "Os mapas de 1911 e 1920 da série do IBGE mostram o Território do Acre separado dos estados. São documentos úteis para acompanhar a nova configuração após o acordo."
+    ],
+    "mudancas": [
+      "A área do Acre passa da Bolívia para o Brasil em 1903.",
+      "O Acre é administrado como território federal, não como estado.",
+      "O mapa de 1911 já registra o Território do Acre."
+    ],
+    "leitura": "Use as páginas 3 e 4 do PDF do IBGE para comparar os mapas de 1911 e 1920. O Acre aparece como território federal, enquanto as demais unidades aparecem como estados ou Distrito Federal.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1911",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 3,
+        "credito": "IBGE — mapa de 1911.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      },
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1920",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 4,
+        "credito": "IBGE — mapa de 1920.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "Portal do Estado do Acre — história do Acre",
+        "url": "https://estado.ac.gov.br/acre/"
+      },
+      {
+        "nome": "IBGE — evolução territorial 1872–2010",
+        "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ]
+  },
+  {
+    "id": "1933-1940",
+    "ordem": 12,
+    "ano": "1933–1940",
+    "titulo": "A padronização administrativa e a Era Vargas",
+    "subtitulo": "A divisão estadual é consolidada e surgem novos parâmetros censitários",
+    "categoria": "Era Vargas",
+    "resumo": "Os mapas de 1933 e 1940 registram mudanças administrativas e a consolidação de uma divisão territorial mais padronizada. O Censo de 1940 foi o primeiro realizado pelo IBGE, criado em 1936, e trouxe uma estrutura estatística nacional mais integrada.",
+    "detalhes": [
+      "O mapa de 1933 foi produzido a partir da Divisão Administrativa do Brasil daquele ano, pois não houve censo em 1930. A grafia dos estados e de cidades variava em relação à atual.",
+      "Em 1940, o mapa já mostra Goiânia como capital de Goiás, após a transferência da capital estadual. Também aparecem questões de limites interestaduais, como os litígios entre Piauí e Ceará e entre Minas Gerais e Espírito Santo, que seriam resolvidos posteriormente.",
+      "A criação de órgãos nacionais de estatística e geografia ajudou a padronizar a representação do território, embora a resolução dos limites locais continuasse sendo um processo político e técnico."
+    ],
+    "mudancas": [
+      "Goiânia aparece como capital de Goiás no mapa de 1940.",
+      "Os mapas mostram litígios interestaduais ainda em aberto.",
+      "O IBGE passa a realizar o censo nacional de 1940."
+    ],
+    "leitura": "As páginas 5 e 6 do PDF oficial mostram os mapas de 1933 e 1940. Compare especialmente a capital de Goiás e as indicações de litígios entre estados.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1933",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 5,
+        "credito": "IBGE — mapa de 1933.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      },
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1940",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 6,
+        "credito": "IBGE — mapa de 1940, fonte: Censo Demográfico 1940.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — apresentação da evolução territorial 1872–2010",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/municipios_1872_1991/Documentacao/Evolucao_da_divisao_territorial_do_Brasil_1872%20a%202010_apresentacao_do_conteudo_digital.pdf"
+      }
+    ]
+  },
+  {
+    "id": "1943-1950",
+    "ordem": 13,
+    "ano": "1943–1950",
+    "titulo": "A criação dos territórios federais",
+    "subtitulo": "Amapá, Rio Branco, Guaporé, Ponta Porã e Iguaçu",
+    "categoria": "Territórios federais",
+    "resumo": "Durante a Segunda Guerra Mundial, o governo federal criou territórios federais em áreas de fronteira consideradas estratégicas. O Decreto-Lei nº 5.812, de 13 de setembro de 1943, criou Amapá, Rio Branco, Guaporé, Ponta Porã e Iguaçu. Fernando de Noronha já havia sido transformado em território federal em 1942.",
+    "detalhes": [
+      "Amapá foi desmembrado do Pará; Rio Branco, do Amazonas; Guaporé, de áreas do Amazonas e de Mato Grosso; Ponta Porã, de Mato Grosso; e Iguaçu, de áreas do Paraná e de Santa Catarina. As novas unidades ficavam sob administração direta da União.",
+      "A Constituição de 1946 extinguiu os territórios de Ponta Porã e Iguaçu e devolveu suas áreas aos estados de origem. Amapá, Rio Branco, Guaporé, Acre e Fernando de Noronha continuaram com estatutos territoriais federais.",
+      "O mapa de 1950 mostra os territórios federais que permaneceram depois das mudanças do pós-guerra. As linhas destacam uma divisão diferente da que existia antes de 1942–1943."
+    ],
+    "mudancas": [
+      "Amapá, Rio Branco e Guaporé passaram a existir como territórios federais duradouros.",
+      "Ponta Porã e Iguaçu foram extintos em 1946.",
+      "Fernando de Noronha também teve estatuto de território federal nesse período."
+    ],
+    "leitura": "A página 7 da publicação do IBGE mostra a divisão territorial de 1950. Compare os territórios federais ao norte e no oeste com as fronteiras estaduais anteriores.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1950",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 7,
+        "credito": "IBGE — mapa de 1950.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "Decreto-Lei nº 5.812/1943 — Câmara dos Deputados",
+        "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5812-13-setembro-1943-415787-publicacaooriginal-1-pe.html"
+      },
+      {
+        "nome": "IBGE — evolução territorial 1872–2010",
+        "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ]
+  },
+  {
+    "id": "1960-1970",
+    "ordem": 14,
+    "ano": "1960–1970",
+    "titulo": "Brasília, Guanabara e a nova capital federal",
+    "subtitulo": "A capital deixa o Rio de Janeiro e vai para o Planalto Central",
+    "categoria": "Reorganização federativa",
+    "resumo": "Em 21 de abril de 1960, Brasília foi inaugurada e a capital federal foi transferida do Rio de Janeiro para o Planalto Central. O antigo Distrito Federal foi transformado no Estado da Guanabara, enquanto o novo Distrito Federal passou a abrigar Brasília.",
+    "detalhes": [
+      "O mapa de 1960 registra uma situação administrativa singular: o Estado da Guanabara ocupava a cidade do Rio de Janeiro, enquanto o antigo Estado do Rio de Janeiro tinha Niterói como capital.",
+      "O território de Guaporé passou a chamar-se Rondônia em 1956; o Território do Rio Branco recebeu o nome de Roraima em 1962. O Acre foi elevado a estado em 1962.",
+      "Os mapas da década de 1960 também registram os territórios federais de Amapá, Roraima e Rondônia. A configuração ainda era diferente da federação atual, pois alguns desses territórios só se tornariam estados posteriormente."
+    ],
+    "mudancas": [
+      "Brasília substitui o Rio de Janeiro como capital federal em 1960.",
+      "Surge o Estado da Guanabara, separado do Estado do Rio de Janeiro.",
+      "Acre torna-se estado em 1962; Guaporé e Rio Branco mudam de nome para Rondônia e Roraima."
+    ],
+    "leitura": "O mapa de 1960 contém um detalhe ampliado da região do Rio de Janeiro e da Guanabara. O mapa de 1970 permite observar a situação após a elevação do Acre a estado.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1960",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 8,
+        "credito": "IBGE — mapa de 1960.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      },
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1970",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 9,
+        "credito": "IBGE — mapa de 1970.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — apresentação da evolução territorial 1872–2010",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/municipios_1872_1991/Documentacao/Evolucao_da_divisao_territorial_do_Brasil_1872%20a%202010_apresentacao_do_conteudo_digital.pdf"
+      }
+    ]
+  },
+  {
+    "id": "1977-1980",
+    "ordem": 15,
+    "ano": "1977–1980",
+    "titulo": "Mato Grosso do Sul e a fusão da Guanabara",
+    "subtitulo": "O Centro-Oeste e o Sudeste recebem novos contornos",
+    "categoria": "Reorganização federativa",
+    "resumo": "A Lei Complementar nº 31, de 11 de outubro de 1977, criou o Estado de Mato Grosso do Sul pelo desmembramento de parte do Mato Grosso. O novo estado foi instalado em 1º de janeiro de 1979. No Sudeste, a fusão dos estados da Guanabara e do Rio de Janeiro entrou em vigor em 1975.",
+    "detalhes": [
+      "A criação de Mato Grosso do Sul modificou de forma importante a divisão do Centro-Oeste. Campo Grande tornou-se a capital do novo estado.",
+      "A fusão da Guanabara com o antigo Estado do Rio de Janeiro restabeleceu uma única unidade federativa para a cidade do Rio de Janeiro e seu entorno estadual, com a capital estadual transferida de Niterói para a cidade do Rio.",
+      "O mapa de 1980 registra os efeitos dessas mudanças. Rondônia ainda aparece como território federal, pois só foi elevado a estado em 1981, com instalação no ano seguinte."
+    ],
+    "mudancas": [
+      "Mato Grosso foi dividido em Mato Grosso e Mato Grosso do Sul.",
+      "Guanabara foi fundida ao Estado do Rio de Janeiro.",
+      "Rondônia ainda era território federal em 1980."
+    ],
+    "leitura": "A página de 1980 da série do IBGE permite observar Mato Grosso do Sul separado do Mato Grosso e a ausência do antigo Estado da Guanabara como unidade independente.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1980",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 10,
+        "credito": "IBGE — mapa de 1980.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "Lei Complementar nº 31/1977 — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp31.htm"
+      },
+      {
+        "nome": "IBGE — apresentação da evolução territorial 1872–2010",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/municipios_1872_1991/Documentacao/Evolucao_da_divisao_territorial_do_Brasil_1872%20a%202010_apresentacao_do_conteudo_digital.pdf"
+      }
+    ]
+  },
+  {
+    "id": "1988-1991",
+    "ordem": 16,
+    "ano": "1988–1991",
+    "titulo": "A Constituição de 1988 redesenha a federação",
+    "subtitulo": "Tocantins, Amapá e Roraima passam a ser estados",
+    "categoria": "Nova República",
+    "resumo": "A Constituição Federal de 1988 promoveu uma grande reorganização federativa. O norte de Goiás foi desmembrado para formar Tocantins; Amapá e Roraima deixaram de ser territórios federais e foram elevados a estados. Fernando de Noronha deixou de ser território federal e foi reincorporado a Pernambuco como distrito estadual.",
+    "detalhes": [
+      "Rondônia já havia se tornado estado em 1981, com instalação em 1982. Com a Constituição de 1988, Tocantins, Amapá e Roraima passaram a integrar a federação como estados.",
+      "O novo estado do Tocantins foi instalado em 1º de janeiro de 1989. Sua criação alterou a configuração do antigo Estado de Goiás, que passou a ter os limites atuais.",
+      "O mapa de 1991 é um dos primeiros da série do IBGE a mostrar a composição territorial posterior à Constituição de 1988: 26 estados e o Distrito Federal. Fernando de Noronha aparece como distrito estadual de Pernambuco."
+    ],
+    "mudancas": [
+      "Criação do Estado do Tocantins, desmembrado de Goiás.",
+      "Amapá e Roraima tornam-se estados.",
+      "Fernando de Noronha passa à condição de distrito estadual de Pernambuco."
+    ],
+    "leitura": "O mapa de 1991 é uma referência especialmente importante porque mostra a divisão político-administrativa posterior às mudanças constitucionais de 1988.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 1991",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 11,
+        "credito": "IBGE — mapa de 1991.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — apresentação da evolução territorial 1872–2010",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/municipios_1872_1991/Documentacao/Evolucao_da_divisao_territorial_do_Brasil_1872%20a%202010_apresentacao_do_conteudo_digital.pdf"
+      },
+      {
+        "nome": "IBGE — Evolução da divisão territorial do Brasil",
+        "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ]
+  },
+  {
+    "id": "2000-2010",
+    "ordem": 17,
+    "ano": "2000–2010",
+    "titulo": "A divisão territorial no século XXI",
+    "subtitulo": "A estrutura de 26 estados e o Distrito Federal se consolida",
+    "categoria": "Brasil contemporâneo",
+    "resumo": "Os mapas do IBGE de 2000 e 2010 mostram a federação com 26 estados e o Distrito Federal. As mudanças mais expressivas na divisão estadual já tinham ocorrido: criação do Acre como estado, Rondônia, Mato Grosso do Sul, Tocantins, Amapá e Roraima.",
+    "detalhes": [
+      "No nível estadual, os mapas de 2000 e 2010 mantêm a organização resultante das alterações de 1977 a 1988. As mudanças administrativas mais frequentes passaram a ocorrer sobretudo no nível municipal, com criação, extinção e alteração de limites de municípios.",
+      "A divisão regional do país é apresentada em cinco grandes regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul. Essas regiões são agrupamentos estatísticos e de planejamento, diferentes da hierarquia das unidades da Federação.",
+      "A série histórica do IBGE também permite observar a evolução dos municípios, mas os limites municipais históricos devem ser lidos com atenção às notas técnicas da publicação."
+    ],
+    "mudancas": [
+      "Mantêm-se 26 estados e o Distrito Federal.",
+      "As transformações cartográficas mais numerosas ocorrem na malha municipal.",
+      "As cinco grandes regiões continuam organizando a leitura regional do país."
+    ],
+    "leitura": "As páginas de 2000 e 2010 do PDF do IBGE mostram a federação contemporânea. Compare a configuração de 1991 com a de 2010 para observar a continuidade dos limites estaduais e as mudanças municipais.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 2000",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 12,
+        "credito": "IBGE — mapa de 2000.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      },
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Divisão territorial em 2010",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/evolucao_da_divisao_territorial_do_brasil/evolucao_da_divisao_territorial_do_brasil_1872_2010/evolucao_da_divisao_territorial_mapas.pdf",
+        "pagina": 13,
+        "credito": "IBGE — mapa de 2010.",
+        "fonte": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — Evolução da Divisão Territorial do Brasil (1872–2010)",
+        "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/15771-evolucao-da-divisao-territorial-do-brasil.html"
+      }
+    ]
+  },
+  {
+    "id": "2023-presente",
+    "ordem": 18,
+    "ano": "2023–presente",
+    "titulo": "O mapa político atual do Brasil",
+    "subtitulo": "26 estados, Distrito Federal e cinco grandes regiões",
+    "categoria": "Configuração atual",
+    "resumo": "A configuração federativa contemporânea é formada por 26 estados e o Distrito Federal, totalizando 27 unidades da Federação. O Brasil é organizado em cinco grandes regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul.",
+    "detalhes": [
+      "A configuração estadual atual é resultado de um processo que começou com a colonização portuguesa e passou por tratados internacionais, expansão da ocupação, criação de províncias imperiais e reorganizações republicanas. Não houve uma única data em que o mapa atual tenha sido criado por inteiro.",
+      "O mapa político de 2023 do IBGE foi produzido a partir da Base Cartográfica Contínua do Brasil e apresenta as 27 unidades da Federação, suas capitais e sedes municipais. A publicação também incorpora informações do Censo Demográfico de 2022.",
+      "Fernando de Noronha não é uma unidade da Federação separada: é um distrito estadual de Pernambuco. O Distrito Federal tem condição própria e não é dividido em municípios."
+    ],
+    "mudancas": [
+      "26 estados e 1 Distrito Federal.",
+      "Cinco grandes regiões geográficas.",
+      "Fernando de Noronha é distrito estadual de Pernambuco."
+    ],
+    "leitura": "O mapa oficial do IBGE é fornecido em PDF. A versão de 2023 é a referência cartográfica atual utilizada nesta aplicação; para dados e eventuais atualizações posteriores, consulte sempre a página de Mapas Políticos do IBGE.",
+    "mapas": [
+      {
+        "tipo": "pdf",
+        "titulo": "IBGE — Mapa político do Brasil (2023)",
+        "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_do_brasil/politico/brasil_politico5000k_2023.pdf",
+        "pagina": 1,
+        "credito": "IBGE — Mapa Político do Brasil, Base Cartográfica Contínua do Brasil, edição 2023.",
+        "fonte": "https://www.ibge.gov.br/geociencias/cartas-e-mapas/mapas-de-referencia/15816-politico.html"
+      }
+    ],
+    "fontes": [
+      {
+        "nome": "IBGE — Mapas Políticos (edição 2023)",
+        "url": "https://www.ibge.gov.br/geociencias/cartas-e-mapas/mapas-de-referencia/15816-politico.html"
+      },
+      {
+        "nome": "IBGE — Divisão político-administrativa e regional",
+        "url": "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18310-divisao-politico-administrativa-e-regional.html"
+      }
+    ]
+  }
+]
